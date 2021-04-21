@@ -6,7 +6,8 @@ Welcome to the MR Platform wiki! The Collaborative MR Platform of CDI is a resea
 Before you get started at developing your application, it's better to take a look at the [platform architecture](). The linked page explains how multiple systems can be connected to function together, and discusses the possibility to extend this platform with your own soft/hardware.
 
 But, long story short, here's a diagram of the architecture for your reference:
-(Diagram TBD)
+
+![Architecture](https://github.com/tongji-cdi/mr-platform/raw/main/images/architecture.png)
 
 ## Getting started
 | I'm a developer! | I'm the admin! |
