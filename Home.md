@@ -3,7 +3,10 @@
 Welcome to the MR Platform wiki! The Collaborative MR Platform of CDI is a research platform that supercharges virtual reality with **physical-virtual object correspondence** and **multi-user collaboration** capabilities. This is achieved by combining motion tracking with VR using custom software in Unity, which supports a wide variety of research cases.
 
 ## A first look
-Before you get started at developing your application, it's better to take a look the [platform architecture](). The linked page explains how multiple systems can be connected to function together, and discusses the possibility to extend this platform with your own soft/hardware.
+Before you get started at developing your application, it's better to take a look at the [platform architecture](). The linked page explains how multiple systems can be connected to function together, and discusses the possibility to extend this platform with your own soft/hardware.
+
+But, long story short, here's a diagram of the architecture for your reference:
+(Diagram TBD)
 
 ## Getting started
 | I'm a developer! | I'm the admin! |
