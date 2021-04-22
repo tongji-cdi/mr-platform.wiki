@@ -1,0 +1,1 @@
+![Architecture](https://github.com/tongji-cdi/mr-platform/raw/main/images/architecture.png)
