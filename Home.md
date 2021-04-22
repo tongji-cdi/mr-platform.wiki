@@ -1,4 +1,4 @@
-![A photo of an autonomous car testing tool developed using the platform.](https://github.com/tongji-cdi/mr-platform/raw/main/images/teaser.png)
+![A photo of an autonomous car testing tool developed using the platform.](../raw/main/images/teaser.png)
 
 Welcome to the MR Platform wiki! The Collaborative MR Platform of CDI is a research platform that supercharges virtual reality with **physical-virtual object correspondence** and **multi-user collaboration** capabilities. This is achieved by combining motion tracking with VR using custom software in Unity, which supports a wide variety of research cases.
 
