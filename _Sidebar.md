@@ -1,6 +1,6 @@
 - [[Home]]
 - [[Platform Architecture]]
-- [[Tutorial]]
+- [Tutorials](Tutorial)
   - [Booting and calibrating the system](Tutorial%3A-Booting-and-calibrating-the-system)
   - [A Minimal MR Application](Tutorial%3A-A-minimal-MR-application)
 - [Developer Docs](Dev-docs)
