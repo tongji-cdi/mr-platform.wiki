@@ -12,4 +12,4 @@ But, long story short, here's a diagram of the architecture for your reference:
 ## Getting started
 | I'm a developer! | I'm the admin! |
 |:----------------:|:--------------:|
-| ![dev](../raw/main/images/dev.png) <br> [Read the tutorial]() <br> [See the docs]() | ![admin](../raw/main/images/admin.png) <br> [Read the <br> admin manual]() |
+| ![dev](../raw/main/images/dev.png) <br> [Read the tutorial](Tutorial) <br> [See the docs](Dev-docs) | ![admin](../raw/main/images/admin.png) <br> [Read the <br> admin manual](Admin-docs) |
